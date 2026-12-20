@@ -2,7 +2,7 @@ name: Schedule Job
 
 on: 
   schedule:
-    - cron: "52 12 * * *"
+    - cron: "29 7 * * *"
 
 jobs:
   run-script: 
